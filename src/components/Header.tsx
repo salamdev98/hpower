@@ -29,16 +29,18 @@ export default function Header() {
     >
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
-          <div className="flex items-center space-x-2">
-            <div className="w-12 h-12 bg-gradient-to-br from-blue-600 to-red-600 rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold text-xl">HE</span>
-            </div>
-            <div>
-              <h1 className={`font-bold text-xl ${isScrolled ? 'text-gray-900' : 'text-white'}`}>
-                HeavyEquip
+          <div className="flex items-center space-x-3">
+            <img 
+              src="/logo.png" 
+              alt="High Power Building Materials Trading LLC" 
+              className="h-20 w-auto object-contain"
+            />
+            <div className="flex flex-col leading-none">
+              <h1 className={`text-3xl font-bold tracking-[0.15em] ${isScrolled ? 'text-gray-900' : 'text-white'}`}>
+                HIGH POWER
               </h1>
-              <p className={`text-xs ${isScrolled ? 'text-gray-600' : 'text-gray-300'}`}>
-                Industrial Solutions
+              <p className={`text-sm tracking-[0em] -mt-[10px] ${isScrolled ? 'text-gray-600' : 'text-gray-300'}`}>
+                Building Materials Trading LLC
               </p>
             </div>
           </div>

@@ -13,13 +13,19 @@ export default function Footer() {
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
           <div>
-            <div className="flex items-center space-x-2 mb-4">
-              <div className="w-10 h-10 bg-gradient-to-br from-blue-500 to-red-500 rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold">HE</span>
-              </div>
-              <div>
-                <h3 className="font-bold text-lg">HeavyEquip</h3>
-                <p className="text-xs text-gray-300">Industrial Solutions</p>
+            <div className="flex items-center space-x-3 mb-4">
+              <img 
+                src="/logo.png" 
+                alt="High Power Building Materials Trading LLC" 
+                className="h-12 w-auto object-contain"
+              />
+              <div className="flex flex-col leading-none">
+                <h3 className="text-xl font-bold tracking-[0.15em]">
+                  HIGH POWER
+                </h3>
+                <p className="text-xs tracking-[0em] -mt-[8px] text-gray-300">
+                  Building Materials Trading LLC
+                </p>
               </div>
             </div>
             <p className="text-gray-300 text-sm mb-4">
