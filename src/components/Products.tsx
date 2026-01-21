@@ -4,164 +4,293 @@ import { ArrowRight, X, ChevronLeft, ChevronRight } from 'lucide-react';
 // Main products data
 const products = [
   {
-    image: 'https://images.pexels.com/photos/1108572/pexels-photo-1108572.jpeg',
-    title: 'Excavators',
-    description: 'Heavy-duty hydraulic excavators for all terrains'
+    image: 'public/screwandpiston.png',
+    title: 'Air Compressors',
+    description: 'Screw and piston air compressors for all industrial needs'
   },
   {
-    image: 'https://images.pexels.com/photos/1216589/pexels-photo-1216589.jpeg',
-    title: 'Wheel Loaders',
-    description: 'Efficient material handling and loading solutions'
+    image: 'public/pneumatic.png',
+    title: 'Pneumatic Tools',
+    description: 'Complete range of pneumatic tools and fittings'
   },
   {
-    image: 'https://images.pexels.com/photos/162568/traffic-lights-construction-site-new-building-162568.jpeg',
-    title: 'Forklifts',
-    description: 'Versatile lifting equipment for warehouses'
+    image: 'public/powertools.png',
+    title: 'Power Tools',
+    description: 'Battery and corded power tools for every application'
   },
   {
-    image: 'https://images.pexels.com/photos/257700/pexels-photo-257700.jpeg',
-    title: 'Cranes',
-    description: 'Tower and mobile cranes for heavy lifting'
+    image: 'public/concrete.png',
+    title: 'Construction Equipment',
+    description: 'Heavy-duty construction equipment and machinery'
   },
   {
-    image: 'https://images.pexels.com/photos/1644888/pexels-photo-1644888.jpeg',
-    title: 'Dozers',
-    description: 'Powerful bulldozers for earthmoving projects'
+    image: 'public/safety.png',
+    title: 'Safety Products',
+    description: 'Comprehensive safety gear and protective equipment'
   },
   {
-    image: 'https://images.pexels.com/photos/159358/construction-site-build-construction-work-159358.jpeg',
-    title: 'Skid Steer Loaders',
-    description: 'Compact loaders for tight work spaces'
+    image: 'public/genandpumps.png',
+    title: 'Generators & Pumps',
+    description: 'Reliable power generators and water pumps'
   },
   {
-    image: 'https://images.pexels.com/photos/585418/pexels-photo-585418.jpeg',
-    title: 'Attachments',
-    description: 'Wide range of equipment attachments'
+    image: 'public/automotive.png',
+    title: 'Automotive Equipment',
+    description: 'Professional automotive service equipment'
   },
   {
-    image: 'https://images.pexels.com/photos/1427107/pexels-photo-1427107.jpeg',
-    title: 'Accessories',
-    description: 'Quality parts and maintenance accessories'
+    image: 'public/woodwork.png',
+    title: 'Woodworking Tools',
+    description: 'Complete woodworking solutions and consumables'
   }
 ];
 
 // Sub-products data for each main product
 const subProductsData = {
-  'Excavators': {
-    mainImage: 'https://images.pexels.com/photos/1108572/pexels-photo-1108572.jpeg',
+  'Air Compressors': {
+    mainImage: '',
     subProducts: [
       {
         id: 1,
-        name: 'Mini Excavator',
-        description: 'Compact excavator for tight spaces and urban construction projects',
-        image: 'https://images.pexels.com/photos/162568/traffic-lights-construction-site-new-building-162568.jpeg',
-        features: ['5-8 ton capacity', 'Zero tail swing', 'Hydraulic breaker ready', 'Low emission engine']
+        name: 'Screw Air Compressor',
+        description: 'High-efficiency rotary screw compressor for continuous operation',
+        image: 'public/screwcompressor.png',
+        features: ['Continuous duty', 'Energy efficient', 'Low maintenance', 'Quiet operation']
       },
       {
         id: 2,
-        name: 'Crawler Excavator',
-        description: 'Heavy-duty crawler-mounted excavator for demanding terrain',
-        image: 'https://images.pexels.com/photos/1216589/pexels-photo-1216589.jpeg',
-        features: ['20-45 ton capacity', 'Advanced hydraulics', 'Long reach options', 'Grade control system']
+        name: 'Piston Air Compressor',
+        description: 'Reliable piston compressor for intermittent use',
+        image: 'public/piston.png',
+        features: ['Heavy-duty construction', 'Cost-effective', 'Easy maintenance', 'Portable options']
       },
       {
         id: 3,
-        name: 'Wheeled Excavator',
-        description: 'Mobile excavator for road projects and quick deployment',
-        image: 'https://images.pexels.com/photos/257700/pexels-photo-257700.jpeg',
-        features: ['15-30 ton capacity', 'Fast travel speed', 'Road legal', 'All-wheel steering']
+        name: 'Oil Free Silent Compressor',
+        description: 'Clean, quiet operation for sensitive environments',
+        image: 'public/oilfree.png',
+        features: ['100% oil-free air', 'Ultra-quiet', 'Medical grade', 'Low vibration']
       },
       {
         id: 4,
-        name: 'Long Reach Excavator',
-        description: 'Specialized for dredging, demolition, and deep excavation',
-        image: 'https://images.pexels.com/photos/1644888/pexels-photo-1644888.jpeg',
-        features: ['Extended boom', 'High precision control', 'Demolition attachments', 'Enhanced stability']
+        name: 'Petrol & Diesel Compressor',
+        description: 'Portable compressors for outdoor and remote locations',
+        image: 'public/petrol.png',
+        features: ['Portable design', 'Fuel efficient', 'All-terrain use', 'Robust construction']
       }
     ]
   },
-  'Wheel Loaders': {
-    mainImage: 'https://images.pexels.com/photos/1216589/pexels-photo-1216589.jpeg',
+  'Pneumatic Tools': {
+    mainImage: '',
     subProducts: [
       {
         id: 1,
-        name: 'Compact Loader',
-        description: 'Small footprint loader perfect for confined spaces',
-        image: 'https://images.pexels.com/photos/159358/construction-site-build-construction-work-159358.jpeg',
-        features: ['1.5m³ bucket', 'High maneuverability', 'Low fuel consumption', 'Quick attach system']
+        name: 'Air Drill',
+        description: 'Powerful pneumatic drill for industrial applications',
+        image: 'public/airdrill.png',
+        features: ['High torque', 'Variable speed', 'Reversible', 'Ergonomic design']
       },
       {
         id: 2,
-        name: 'Medium Loader',
-        description: 'Versatile workhorse for general construction and material handling',
-        image: 'https://images.pexels.com/photos/585418/pexels-photo-585418.jpeg',
-        features: ['3.0m³ bucket', 'Quick coupler', 'Advanced hydraulics', 'Climate control cab']
+        name: 'Air Orbital Sander',
+        description: 'Smooth finishing with pneumatic orbital sander',
+        image: 'public/Air-Orbital-Sander.png',
+        features: ['Vibration-free', 'Dust collection', 'Variable orbit', 'Lightweight']
       },
       {
         id: 3,
-        name: 'Large Loader',
-        description: 'High capacity loading for mining and large-scale projects',
-        image: 'https://images.pexels.com/photos/1427107/pexels-photo-1427107.jpeg',
-        features: ['6.0m³ bucket', 'High lift capacity', 'Tier 4 engine', 'Advanced telematics']
+        name: 'Rivet Gun',
+        description: 'Heavy-duty pneumatic riveting tool',
+        image: 'public/Rivet-Gun.png',
+        features: ['High riveting force', 'Quick operation', 'Durable construction', 'Easy maintenance']
+      },
+      {
+        id: 4,
+        name: 'Fittings & Lubricants',
+        description: 'Complete range of compressor accessories',
+        image: 'public/Fittings-lubricants.png',
+        features: ['Quality fittings', 'Air hoses', 'Quick couplers', 'Compressor oils']
       }
     ]
   },
-  'Forklifts': {
-    mainImage: 'https://images.pexels.com/photos/162568/traffic-lights-construction-site-new-building-162568.jpeg',
+  'Power Tools': {
+    mainImage: '',
     subProducts: [
       {
         id: 1,
-        name: 'Electric Forklift',
-        description: 'Zero emissions forklift for indoor warehousing and manufacturing',
-        image: 'https://images.pexels.com/photos/1108572/pexels-photo-1108572.jpeg',
-        features: ['2-3 ton capacity', 'Quiet operation', 'Low maintenance', 'Fast charging']
+        name: 'Battery Drill',
+        description: 'Cordless drill with long-lasting battery performance',
+        image: 'public/batterdrill.png',
+        features: ['Lithium-ion battery', 'Quick charging', 'LED work light', 'Multiple speeds']
       },
       {
         id: 2,
-        name: 'Diesel Forklift',
-        description: 'Outdoor heavy-duty forklift for construction sites and yards',
-        image: 'https://images.pexels.com/photos/1216589/pexels-photo-1216589.jpeg',
-        features: ['5-8 ton capacity', 'All-terrain tires', 'High torque engine', 'Extended runtime']
+        name: 'Miter Saw',
+        description: 'Precision cutting for angles and bevels',
+        image: 'public/miter.png',
+        features: ['Laser guide', 'Compound cuts', 'Dust collection', 'Adjustable fence']
       },
       {
         id: 3,
-        name: 'Reach Truck',
-        description: 'High rack storage solution for modern warehouses',
-        image: 'https://images.pexels.com/photos/257700/pexels-photo-257700.jpeg',
-        features: ['Double reach capability', 'Narrow aisle operation', 'High visibility mast', 'Energy recovery']
+        name: 'Jig Saw',
+        description: 'Versatile cutting tool for curved and straight cuts',
+        image: 'public/jigsaw.png',
+        features: ['Variable speed', 'Orbital action', 'Tool-free blade change', 'Bevel cutting']
+      },
+      {
+        id: 4,
+        name: 'Corded Drill',
+        description: 'Powerful electric drill for heavy-duty applications',
+        image: 'public/cordeddrill.png',
+        features: ['Unlimited runtime', 'High power output', 'Reversible', 'Keyless chuck']
+      }
+    ]
+  },
+  'Construction Equipment': {
+    mainImage: '',
+    subProducts: [
+      {
+        id: 1,
+        name: 'Concrete Mixer',
+        description: 'Efficient mixing for concrete and mortar',
+        image: 'public/mixer.png',
+        features: ['Large capacity', 'Durable drum', 'Easy cleaning', 'Portable design']
+      },
+      {
+        id: 2,
+        name: 'Vibrator & Shaft',
+        description: 'Concrete vibrators for air removal and compaction',
+        image: 'public/vibrator.png',
+        features: ['Variable frequency', 'Flexible shaft', 'Heavy-duty motor', 'Easy handling']
+      }
+    ]
+  },
+  'Safety Products': {
+    mainImage: '',
+    subProducts: [
+      {
+        id: 1,
+        name: 'Safety Jacket',
+        description: 'High-visibility safety jackets for work sites',
+        image: 'public/jackets.png',
+        features: ['Reflective strips', 'Breathable fabric', 'Multiple pockets', 'EN certified']
+      },
+      {
+        id: 2,
+        name: 'Safety Shoes',
+        description: 'Protective footwear for industrial environments',
+        image: 'public/shoes.png',
+        features: ['Steel toe cap', 'Slip resistant', 'Oil resistant', 'Comfortable fit']
+      },
+      {
+        id: 3,
+        name: 'Helmet',
+        description: 'Head protection helmets meeting safety standards',
+        image: 'public/helmet.png',
+        features: ['Impact resistant', 'Adjustable fit', 'Ventilation holes', 'Chin strap']
+      },
+      {
+        id: 4,
+        name: 'Workwear & Coverall',
+        description: 'Complete range of pants, shirts, and coveralls',
+        image: 'public/pant.png',
+        features: ['Durable fabric', 'Multiple sizes', 'Flame retardant options', 'Comfortable fit']
+      }
+    ]
+  },
+  'Generators & Pumps': {
+    mainImage: '',
+    subProducts: [
+      {
+        id: 1,
+        name: 'Generator',
+        description: 'Reliable power generators for backup and remote use',
+        image: 'public/generator.png',
+        features: ['Multiple outputs', 'Fuel efficient', 'Low noise', 'Overload protection']
+      },
+      {
+        id: 2,
+        name: 'Petrol Water Pump',
+        description: 'Portable water pumps for various applications',
+        image: 'public/petrolpump.png',
+        features: ['High flow rate', 'Self-priming', 'Easy start', 'Durable construction']
+      },
+      {
+        id: 3,
+        name: 'Petrol & Diesel Engine',
+        description: 'Reliable engines for various equipment',
+        image: 'public/petrolanddiesel.png',
+        features: ['High power output', 'Fuel efficient', 'Easy maintenance', 'Long lifespan']
+      },
+      {
+        id: 4,
+        name: 'Compactor',
+        description: 'Soil and asphalt compaction equipment',
+        image: 'public/compactor.png',
+        features: ['High compaction force', 'Easy operation', 'Durable build', 'Low vibration handle']
+      }
+    ]
+  },
+  'Automotive Equipment': {
+    mainImage: '',
+    subProducts: [
+      {
+        id: 1,
+        name: '2 Post Lift',
+        description: 'Professional two-post vehicle lift for workshops',
+        image: 'public/twopost.png',
+        features: ['High capacity', 'Asymmetric arms', 'Safety locks', 'Durable construction']
+      },
+      {
+        id: 2,
+        name: 'Washing Lift',
+        description: 'Specialized lift for vehicle washing and detailing',
+        image: 'public/washinglift.png',
+        features: ['Corrosion resistant', 'Easy access', 'Safety features', 'Adjustable height']
+      },
+      {
+        id: 3,
+        name: 'Tyre Changer',
+        description: 'Efficient tire changing machine for all vehicle types',
+        image: 'public/tyrechanger.png',
+        features: ['Semi-automatic', 'Bead breaker', 'Rim clamp', 'Easy operation']
+      },
+      {
+        id: 4,
+        name: 'Trolley Jack',
+        description: 'Heavy-duty hydraulic trolley jack',
+        image: 'public/trolleyjack.png',
+        features: ['High lift capacity', 'Smooth operation', 'Safety valve', 'Durable wheels']
+      }
+    ]
+  },
+  'Woodworking Tools': {
+    mainImage: '',
+    subProducts: [
+      {
+        id: 1,
+        name: 'Woodworking Machines',
+        description: 'Professional woodworking machinery and equipment',
+        image: 'public/woodmachines.png',
+        features: ['Precision cutting', 'Heavy-duty build', 'Multiple functions', 'Safety features']
+      },
+      {
+        id: 2,
+        name: 'Saw Blades & Cutters',
+        description: 'High-quality wood cutting blades and router bits',
+        image: 'public/blades.png',
+        features: ['Carbide tipped', 'Various sizes', 'Clean cuts', 'Long lasting']
+      },
+      {
+        id: 3,
+        name: 'Adhesives & Veneers',
+        description: 'Wood adhesives and decorative veneers',
+        image: 'public/adhesive.png',
+        features: ['Strong bonding', 'Quick drying', 'Various finishes', 'Easy application']
       }
     ]
   }
-  // Add similar data for other products
 };
-
-// Fallback sub-products for products not in subProductsData
-const getDefaultSubProducts = (title: string) => ({
-  mainImage: products.find(p => p.title === title)?.image || '',
-  subProducts: [
-    {
-      id: 1,
-      name: `${title} Model A`,
-      description: 'Standard model with basic features for everyday operations',
-      image: 'https://images.pexels.com/photos/1108572/pexels-photo-1108572.jpeg',
-      features: ['Standard capacity', 'Basic controls', 'Reliable performance', 'Easy maintenance']
-    },
-    {
-      id: 2,
-      name: `${title} Model B`,
-      description: 'Enhanced model with advanced features for improved productivity',
-      image: 'https://images.pexels.com/photos/1216589/pexels-photo-1216589.jpeg',
-      features: ['Increased capacity', 'Advanced controls', 'Better efficiency', 'Enhanced safety']
-    },
-    {
-      id: 3,
-      name: `${title} Model C`,
-      description: 'Premium model with all features for maximum performance',
-      image: 'https://images.pexels.com/photos/257700/pexels-photo-257700.jpeg',
-      features: ['Maximum capacity', 'Premium controls', 'Top efficiency', 'Full telematics']
-    }
-  ]
-});
 
 interface SubProduct {
   id: number;

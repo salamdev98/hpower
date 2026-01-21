@@ -3,23 +3,23 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 
 const slides = [
   {
-    image: 'https://images.pexels.com/photos/1108572/pexels-photo-1108572.jpeg',
-    title: 'Hydraulic Excavators',
+    image: 'public/screwandpiston.png',
+    title: 'Screw & Piston Compressors',
     description: 'Heavy-duty excavators for large-scale construction projects'
   },
   {
-    image: 'https://images.pexels.com/photos/1216589/pexels-photo-1216589.jpeg',
-    title: 'Wheel Loaders',
+    image: 'public/indusandpowertools.png',
+    title: 'Industrial & Power Tools',
     description: 'Powerful loaders for material handling and earthmoving'
   },
   {
-    image: 'https://images.pexels.com/photos/257700/pexels-photo-257700.jpeg',
-    title: 'Tower Cranes',
+    image: 'public/woodwork.png',
+    title: 'Wood Working Tools',
     description: 'High-capacity cranes for vertical construction needs'
   },
   {
-    image: 'https://images.pexels.com/photos/1644888/pexels-photo-1644888.jpeg',
-    title: 'Bulldozers',
+    image: 'public/safety.png',
+    title: 'Safety Equipments',
     description: 'Robust dozers for grading and land clearing operations'
   }
 ];
