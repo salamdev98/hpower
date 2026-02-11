@@ -4,42 +4,42 @@ import { ArrowRight, X, ChevronLeft, ChevronRight } from 'lucide-react';
 // Main products data
 const products = [
   {
-    image: 'public/screwandpiston.png',
+    image: './screwandpiston.png',
     title: 'Air Compressors',
     description: 'Screw and piston air compressors for all industrial needs'
   },
   {
-    image: 'public/pneumatic.png',
+    image: '/Pneumatic.png',
     title: 'Pneumatic Tools',
     description: 'Complete range of pneumatic tools and fittings'
   },
   {
-    image: 'public/powertools.png',
+    image: './powertools.png',
     title: 'Power Tools',
     description: 'Battery and corded power tools for every application'
   },
   {
-    image: 'public/concrete.png',
+    image: './concrete.png',
     title: 'Construction Equipment',
     description: 'Heavy-duty construction equipment and machinery'
   },
   {
-    image: 'public/safety.png',
+    image: './safety.png',
     title: 'Safety Products',
     description: 'Comprehensive safety gear and protective equipment'
   },
   {
-    image: 'public/genandpumps.png',
+    image: './genandpumps.png',
     title: 'Generators & Pumps',
     description: 'Reliable power generators and water pumps'
   },
   {
-    image: 'public/automotive.png',
+    image: './automotive.png',
     title: 'Automotive Equipment',
     description: 'Professional automotive service equipment'
   },
   {
-    image: 'public/woodwork.png',
+    image: './woodwork.png',
     title: 'Woodworking Tools',
     description: 'Complete woodworking solutions and consumables'
   }
@@ -54,28 +54,28 @@ const subProductsData = {
         id: 1,
         name: 'Screw Air Compressor',
         description: 'High-efficiency rotary screw compressor for continuous operation',
-        image: 'public/screwcompressor.png',
+        image: './screwcompressor.png',
         features: ['Continuous duty', 'Energy efficient', 'Low maintenance', 'Quiet operation']
       },
       {
         id: 2,
         name: 'Piston Air Compressor',
         description: 'Reliable piston compressor for intermittent use',
-        image: 'public/piston.png',
+        image: './piston.png',
         features: ['Heavy-duty construction', 'Cost-effective', 'Easy maintenance', 'Portable options']
       },
       {
         id: 3,
         name: 'Oil Free Silent Compressor',
         description: 'Clean, quiet operation for sensitive environments',
-        image: 'public/oilfree.png',
+        image: './oilfree.png',
         features: ['100% oil-free air', 'Ultra-quiet', 'Medical grade', 'Low vibration']
       },
       {
         id: 4,
         name: 'Petrol & Diesel Compressor',
         description: 'Portable compressors for outdoor and remote locations',
-        image: 'public/petrol.png',
+        image: './petrol.png',
         features: ['Portable design', 'Fuel efficient', 'All-terrain use', 'Robust construction']
       }
     ]
@@ -87,28 +87,28 @@ const subProductsData = {
         id: 1,
         name: 'Air Drill',
         description: 'Powerful pneumatic drill for industrial applications',
-        image: 'public/airdrill.png',
+        image: './airdrill.png',
         features: ['High torque', 'Variable speed', 'Reversible', 'Ergonomic design']
       },
       {
         id: 2,
         name: 'Air Orbital Sander',
         description: 'Smooth finishing with pneumatic orbital sander',
-        image: 'public/Air-Orbital-Sander.png',
+        image: './Air-Orbital-Sander.png',
         features: ['Vibration-free', 'Dust collection', 'Variable orbit', 'Lightweight']
       },
       {
         id: 3,
         name: 'Rivet Gun',
         description: 'Heavy-duty pneumatic riveting tool',
-        image: 'public/Rivet-Gun.png',
+        image: './Rivet-Gun.png',
         features: ['High riveting force', 'Quick operation', 'Durable construction', 'Easy maintenance']
       },
       {
         id: 4,
         name: 'Fittings & Lubricants',
         description: 'Complete range of compressor accessories',
-        image: 'public/Fittings-lubricants.png',
+        image: './Fittings-lubricants.png',
         features: ['Quality fittings', 'Air hoses', 'Quick couplers', 'Compressor oils']
       }
     ]
@@ -120,28 +120,28 @@ const subProductsData = {
         id: 1,
         name: 'Battery Drill',
         description: 'Cordless drill with long-lasting battery performance',
-        image: 'public/batterdrill.png',
+        image: './batterdrill.png',
         features: ['Lithium-ion battery', 'Quick charging', 'LED work light', 'Multiple speeds']
       },
       {
         id: 2,
         name: 'Miter Saw',
         description: 'Precision cutting for angles and bevels',
-        image: 'public/miter.png',
+        image: './miter.png',
         features: ['Laser guide', 'Compound cuts', 'Dust collection', 'Adjustable fence']
       },
       {
         id: 3,
         name: 'Jig Saw',
         description: 'Versatile cutting tool for curved and straight cuts',
-        image: 'public/jigsaw.png',
+        image: './jigsaw.png',
         features: ['Variable speed', 'Orbital action', 'Tool-free blade change', 'Bevel cutting']
       },
       {
         id: 4,
         name: 'Corded Drill',
         description: 'Powerful electric drill for heavy-duty applications',
-        image: 'public/cordeddrill.png',
+        image: './cordeddrill.png',
         features: ['Unlimited runtime', 'High power output', 'Reversible', 'Keyless chuck']
       }
     ]
@@ -153,14 +153,14 @@ const subProductsData = {
         id: 1,
         name: 'Concrete Mixer',
         description: 'Efficient mixing for concrete and mortar',
-        image: 'public/mixer.png',
+        image: './mixer.png',
         features: ['Large capacity', 'Durable drum', 'Easy cleaning', 'Portable design']
       },
       {
         id: 2,
         name: 'Vibrator & Shaft',
         description: 'Concrete vibrators for air removal and compaction',
-        image: 'public/vibrator.png',
+        image: './vibrator.png',
         features: ['Variable frequency', 'Flexible shaft', 'Heavy-duty motor', 'Easy handling']
       }
     ]
@@ -172,28 +172,28 @@ const subProductsData = {
         id: 1,
         name: 'Safety Jacket',
         description: 'High-visibility safety jackets for work sites',
-        image: 'public/jackets.png',
+        image: './jackets.png',
         features: ['Reflective strips', 'Breathable fabric', 'Multiple pockets', 'EN certified']
       },
       {
         id: 2,
         name: 'Safety Shoes',
         description: 'Protective footwear for industrial environments',
-        image: 'public/shoes.png',
+        image: './shoes.png',
         features: ['Steel toe cap', 'Slip resistant', 'Oil resistant', 'Comfortable fit']
       },
       {
         id: 3,
         name: 'Helmet',
         description: 'Head protection helmets meeting safety standards',
-        image: 'public/helmet.png',
+        image: './helmet.png',
         features: ['Impact resistant', 'Adjustable fit', 'Ventilation holes', 'Chin strap']
       },
       {
         id: 4,
         name: 'Workwear & Coverall',
         description: 'Complete range of pants, shirts, and coveralls',
-        image: 'public/pant.png',
+        image: './pant.png',
         features: ['Durable fabric', 'Multiple sizes', 'Flame retardant options', 'Comfortable fit']
       }
     ]
@@ -205,28 +205,28 @@ const subProductsData = {
         id: 1,
         name: 'Generator',
         description: 'Reliable power generators for backup and remote use',
-        image: 'public/generator.png',
+        image: './generator.png',
         features: ['Multiple outputs', 'Fuel efficient', 'Low noise', 'Overload protection']
       },
       {
         id: 2,
         name: 'Petrol Water Pump',
         description: 'Portable water pumps for various applications',
-        image: 'public/petrolpump.png',
+        image: './petrolpump.png',
         features: ['High flow rate', 'Self-priming', 'Easy start', 'Durable construction']
       },
       {
         id: 3,
         name: 'Petrol & Diesel Engine',
         description: 'Reliable engines for various equipment',
-        image: 'public/petrolanddiesel.png',
+        image: './petrolanddiesel.png',
         features: ['High power output', 'Fuel efficient', 'Easy maintenance', 'Long lifespan']
       },
       {
         id: 4,
         name: 'Compactor',
         description: 'Soil and asphalt compaction equipment',
-        image: 'public/compactor.png',
+        image: './compactor.png',
         features: ['High compaction force', 'Easy operation', 'Durable build', 'Low vibration handle']
       }
     ]
@@ -238,28 +238,28 @@ const subProductsData = {
         id: 1,
         name: '2 Post Lift',
         description: 'Professional two-post vehicle lift for workshops',
-        image: 'public/twopost.png',
+        image: './twopost.png',
         features: ['High capacity', 'Asymmetric arms', 'Safety locks', 'Durable construction']
       },
       {
         id: 2,
         name: 'Washing Lift',
         description: 'Specialized lift for vehicle washing and detailing',
-        image: 'public/washinglift.png',
+        image: './washinglift.png',
         features: ['Corrosion resistant', 'Easy access', 'Safety features', 'Adjustable height']
       },
       {
         id: 3,
         name: 'Tyre Changer',
         description: 'Efficient tire changing machine for all vehicle types',
-        image: 'public/tyrechanger.png',
+        image: './tyrechanger.png',
         features: ['Semi-automatic', 'Bead breaker', 'Rim clamp', 'Easy operation']
       },
       {
         id: 4,
         name: 'Trolley Jack',
         description: 'Heavy-duty hydraulic trolley jack',
-        image: 'public/trolleyjack.png',
+        image: './trolleyjack.png',
         features: ['High lift capacity', 'Smooth operation', 'Safety valve', 'Durable wheels']
       }
     ]
@@ -271,21 +271,21 @@ const subProductsData = {
         id: 1,
         name: 'Woodworking Machines',
         description: 'Professional woodworking machinery and equipment',
-        image: 'public/woodmachines.png',
+        image: './woodmachines.png',
         features: ['Precision cutting', 'Heavy-duty build', 'Multiple functions', 'Safety features']
       },
       {
         id: 2,
         name: 'Saw Blades & Cutters',
         description: 'High-quality wood cutting blades and router bits',
-        image: 'public/blades.png',
+        image: './blades.png',
         features: ['Carbide tipped', 'Various sizes', 'Clean cuts', 'Long lasting']
       },
       {
         id: 3,
         name: 'Adhesives & Veneers',
         description: 'Wood adhesives and decorative veneers',
-        image: 'public/adhesive.png',
+        image: './adhesive.png',
         features: ['Strong bonding', 'Quick drying', 'Various finishes', 'Easy application']
       }
     ]

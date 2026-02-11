@@ -3,22 +3,22 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 
 const slides = [
   {
-    image: 'public/screwandpiston.png',
+    image: './screwandpiston.png',
     title: 'Screw & Piston Compressors',
     description: 'Heavy-duty excavators for large-scale construction projects'
   },
   {
-    image: 'public/indusandpowertools.png',
+    image: './indusandpowertools.png',
     title: 'Industrial & Power Tools',
     description: 'Powerful loaders for material handling and earthmoving'
   },
   {
-    image: 'public/woodwork.png',
+    image: './woodwork.png',
     title: 'Wood Working Tools',
     description: 'High-capacity cranes for vertical construction needs'
   },
   {
-    image: 'public/safety.png',
+    image: './safety.png',
     title: 'Safety Equipments',
     description: 'Robust dozers for grading and land clearing operations'
   }
